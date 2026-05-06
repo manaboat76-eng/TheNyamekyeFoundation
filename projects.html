@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | The Nyamekye Foundation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-projects">
+    <header class="header projects-blur-on-hover">
+      <div class="container nav-wrap">
+        <a href="index.html" class="logo" aria-label="The Namekye Foundation — Home">
+          <img
+            class="logo-img"
+            src="images/logo.png"
+            alt=""
+            width="240"
+            height="240"
+            decoding="async"
+          />
+          <span class="logo-text">The Nyamekye Foundation</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html" class="active">Projects</a>
+          <a href="donate.html">Donate</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="sub-hero reveal projects-blur-on-hover">
+        <div class="container">
+          <h1>Impact Projects</h1>
+          <p>Stories of care, presence and practical support in our communities.</p>
+        </div>
+      </section>
+
+      <section class="section reveal projects-grid-section">
+        <div class="container">
+          <p class="section-intro project-cards-hint">
+            Hover a project card to open the pop-up and dim the rest of the page. On phones, the
+            extra detail stays below the short summary.
+          </p>
+          <div class="grid cards-3">
+            <article class="project-card project-card--hover">
+              <img
+                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80"
+                alt="Children smiling during a foundation visit"
+              />
+              <div class="project-body">
+                <h3>Children's Home Visit</h3>
+                <p>
+                  We provided essential items, shared care, and spent quality time with children to
+                  remind them they are seen, valued, and loved.
+                </p>
+              </div>
+              <div class="project-card__popup">
+                <h4 class="project-write-heading">More about this project</h4>
+                <p>
+                  Add your story here: when it happened, who took part, what you gave or learned, and
+                  how the community responded. Add more paragraphs or lists if you like.
+                </p>
+              </div>
+            </article>
+            <article class="project-card project-card--hover">
+              <img
+                src="images/hospital-visit-hands-of-compassion.png"
+                alt="Volunteers distributing food to people on the street"
+              />
+              <div class="project-body">
+                <h3>Street Outreach</h3>
+                <p>
+                  Our volunteers distributed food and care packs to homeless individuals, bringing
+                  warmth, dignity, and hope in difficult moments.
+                </p>
+              </div>
+              <div class="project-card__popup">
+                <h4 class="project-write-heading">More about this project</h4>
+                <p>
+                  Add your story here: routes or areas covered, number of packs, memorable moments,
+                  and how others can join the next outreach.
+                </p>
+              </div>
+            </article>
+            <article class="project-card project-card--hover">
+              <img
+                src="images/hospital-visit-hands-of-compassion.png"
+                alt="Hands of Compassion flyer — Valentine outreach to the Children's Ward of KNUST Hospital"
+              />
+              <div class="project-body">
+                <h3>Hospital Visit (Valentine's Day)</h3>
+                <p>
+                  We shared gifts, encouragement, and emotional support with children in hospital,
+                  turning a hard day into one filled with joy and comfort.
+                </p>
+              </div>
+              <div class="project-card__popup">
+                <h4 class="project-write-heading">More about this project</h4>
+                <p>
+                  Add your story here: hospital name, gifts or activities, thank-yous from staff or
+                  families, and follow-up plans if any.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal projects-blur-on-hover projects-gallery-section">
+        <div class="container">
+          <h2>Gallery</h2>
+          <p class="section-intro gallery-slideshow-hint">
+            Use the arrows or dots to change photos. Images scale to fit the frame. The show
+            advances on its own and pauses when you hover or focus inside the gallery.
+          </p>
+          <div
+            class="gallery-slideshow"
+            data-gallery-slideshow
+            tabindex="0"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Photo gallery"
+          >
+            <div class="gallery-slideshow__viewport">
+              <div class="gallery-slideshow__track" id="gallery-slideshow-track">
+                <figure class="gallery-slideshow__slide is-active" id="gallery-slide-0">
+                  <img
+                    src="https://images.unsplash.com/photo-1469571486292-b53601020f88?auto=format&fit=crop&w=1200&q=80"
+                    alt="Foundation outreach activity"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="gallery-slideshow__slide" id="gallery-slide-1">
+                  <img
+                    src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1200&q=80"
+                    alt="Volunteers interacting with children"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="gallery-slideshow__slide" id="gallery-slide-2">
+                  <img
+                    src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=1200&q=80"
+                    alt="Team collaboration"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="gallery-slideshow__slide" id="gallery-slide-3">
+                  <img
+                    src="https://images.unsplash.com/photo-1531206715517-5c2b917f7cae?auto=format&fit=crop&w=1200&q=80"
+                    alt="Education outreach support"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="gallery-slideshow__slide" id="gallery-slide-4">
+                  <img
+                    src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80"
+                    alt="Community visit activity"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="gallery-slideshow__slide" id="gallery-slide-5">
+                  <img
+                    src="images/WhatsApp Image 2026-03-22 at 10.20.58 PM.jpeg"
+                    alt="Katanga outreach"
+                    width="1200"
+                    height="900"
+                    decoding="async"
+                  />
+                </figure>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="gallery-slideshow__btn gallery-slideshow__btn--prev"
+              aria-controls="gallery-slideshow-track"
+              aria-label="Previous photo"
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              class="gallery-slideshow__btn gallery-slideshow__btn--next"
+              aria-controls="gallery-slideshow-track"
+              aria-label="Next photo"
+            >
+              ›
+            </button>
+            <div
+              class="gallery-slideshow__dots"
+              role="tablist"
+              aria-label="Choose a gallery photo"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer projects-blur-on-hover">
+      <div class="container">
+        <p>© <span id="year"></span> The Nyamekye Foundation. Let's make an impact.</p>
+        <p class="footer-instagram">
+          <a
+            href="https://www.instagram.com/thenyamekyefoundatin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram @thenyamekyefoundatin</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

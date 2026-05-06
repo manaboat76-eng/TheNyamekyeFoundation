@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donate | The Nyamekye Foundation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="logo" aria-label="The Namekye Foundation — Home">
+          <img
+            class="logo-img"
+            src="images/logo.png"
+            alt=""
+            width="240"
+            height="240"
+            decoding="async"
+          />
+          <span class="logo-text">The Nyamekye Foundation</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="donate.html" class="active">Donate</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="sub-hero reveal">
+        <div class="container">
+          <h1>Support Our Mission</h1>
+          <p>
+            Your support helps us to embark on more impactful projects. At The Nyamekye Fdn, every
+            contribution creates real impact.
+          </p>
+        </div>
+      </section>
+
+      <section class="section donate reveal">
+        <div class="container donate-wrap">
+          <div class="donate-text">
+            <div class="momo-box">
+              <p><strong>Mobile Money Number:</strong> <span id="momo-number">0257951950</span></p>
+              <p><strong>Account Name:</strong> Rose Owusuaa</p>
+              <button class="btn btn-primary" id="copy-momo">Copy MoMo Number</button>
+              <span id="copy-status" aria-live="polite"></span>
+            </div>
+            <div class="how-to-donate">
+              <h3>How to Donate</h3>
+              <ol>
+                <li>Dial <strong>*170#</strong></li>
+                <li>Select <strong>Transfer Money</strong></li>
+                <li>Enter number: <strong>0257951950</strong></li>
+                <li>Enter amount</li>
+                <li>Confirm payment</li>
+              </ol>
+            </div>
+          </div>
+
+          <form
+            class="donation-form card"
+            action="https://formsubmit.co/thenyamekyefdn@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="Donation notification — Nyamekye Foundation" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="" />
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="form-honeypot" aria-hidden="true" />
+            <h3>Notify Us of Donation</h3>
+            <label for="donor-name">Name</label>
+            <input id="donor-name" name="name" type="text" placeholder="Your name" required />
+
+            <label for="donation-amount">Amount donated (optional)</label>
+            <input id="donation-amount" name="amount" type="number" placeholder="e.g. 100" min="1" />
+
+            <label for="donation-message">Message</label>
+            <textarea
+              id="donation-message"
+              name="message"
+              rows="4"
+              placeholder="Share a short message"
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary">Notify Us of Donation</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> The Nyamekye Foundation. Let's make an impact.</p>
+        <p class="footer-instagram">
+          <a
+            href="https://www.instagram.com/thenyamekyefoundatin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram @thenyamekyefoundatin</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

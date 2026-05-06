@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | The Nyamekye Foundation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="logo" aria-label="The Namekye Foundation — Home">
+          <img
+            class="logo-img"
+            src="images/logo.png"
+            alt=""
+            width="240"
+            height="240"
+            decoding="async"
+          />
+          <span class="logo-text">The Nyamekye Foundation</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="donate.html">Donate</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="sub-hero reveal">
+        <div class="container">
+          <h1>Contact Us</h1>
+          <p>We would love to hear from you and explore how we can create impact together.</p>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="container contact-wrap">
+          <div>
+            <h2>Get in Touch</h2>
+            <p>Reach us directly on WhatsApp or email. We are open to volunteers and partners.</p>
+            <p>
+              <a class="btn btn-primary" href="https://wa.me/233257951950" target="_blank" rel="noreferrer"
+                >Chat on WhatsApp</a
+              >
+            </p>
+            <p>
+              Phone / WhatsApp:
+              <a href="tel:+233257951950">0257951950</a>
+            </p>
+            <p>Email: <a href="mailto:thenyamekyefdn@gmail.com">thenyamekyefdn@gmail.com</a></p>
+            <p>
+              Instagram:
+              <a
+                href="https://www.instagram.com/thenyamekyefoundatin/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >@thenyamekyefoundatin</a
+              >
+            </p>
+          </div>
+
+          <form
+            class="card contact-form"
+            action="https://formsubmit.co/thenyamekyefdn@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="Website message — Nyamekye Foundation" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="" />
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="form-honeypot" aria-hidden="true" />
+            <h3>Send a Message</h3>
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Your name" required />
+
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" placeholder="you@example.com" required />
+
+            <label for="contact-msg">Message</label>
+            <textarea id="contact-msg" name="message" rows="4" placeholder="Your message" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> The Nyamekye Foundation. Let's make an impact.</p>
+        <p class="footer-instagram">
+          <a
+            href="https://www.instagram.com/thenyamekyefoundatin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram @thenyamekyefoundatin</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
